@@ -3,7 +3,7 @@
 
     <!-- Stable plugin id. Never change this. -->
     <Id>4BEAEDC8-1F4F-446C-B89C-DB5C7B4E7208</Id>
-    <RepoId>Po11arr/PolarsModProfiles</RepoId>
+    <RepoId>Po11arr/PolarsModFolders</RepoId>
     <FriendlyName>Polar's Mod Profiles</FriendlyName>
     <Author>Polar</Author>
     <Tooltip>Mod profiles, folders, notes and a mod issue check on the Workshop mod screen</Tooltip>
@@ -20,7 +20,7 @@ Settings: hide the category buttons.
 
 Client only, no server install. Changes only the mod screen; press OK there to keep them.
 
-Docs and bug reports: https://github.com/Po11arr/PolarsModProfiles
+Docs and bug reports: https://github.com/Po11arr/PolarsModFolders
     </Description>
 
     <SourceDirectories>

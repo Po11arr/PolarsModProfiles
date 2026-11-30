@@ -1,6 +1,6 @@
 # Polar's Mod Profiles: handoff
 
-Repo: Po11arr/PolarsModProfiles. Client plugin (Pulsar). No server install needed.
+Repo: Po11arr/PolarsModFolders. Client plugin (Pulsar). No server install needed.
 
 ## Goal
 Save named sets of mods and stack them onto a world's mod list. Organise the mod screen into user folders. Add personal notes to mods. Flag missing dependencies and possible mod conflicts before a world loads. Export profiles as files or Steam Workshop collections.

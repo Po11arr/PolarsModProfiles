@@ -1,39 +1,35 @@
 ﻿<?xml version="1.0"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
 
-    <!-- The ID of your plugin, never change this -->
-    <Id>Po11arr/PolarsModProfiles</Id>
-
-    <!-- GitHub repository ID -->
+    <!-- Stable plugin id. Never change this. -->
+    <Id>4BEAEDC8-1F4F-446C-B89C-DB5C7B4E7208</Id>
     <RepoId>Po11arr/PolarsModProfiles</RepoId>
-
     <FriendlyName>Polar's Mod Profiles</FriendlyName>
+    <Author>Polar</Author>
+    <Tooltip>Mod profiles, folders, notes and a mod issue check on the Workshop mod screen</Tooltip>
+    <Description>
+Save, sort and check your mod lists on the Workshop mod screen (New Game, Edit World, scenario customise).
 
-    <Author>Po11arr</Author>
+- Profiles: save the Active mods as a named profile. Load shows its mods, then Add, Replace or Remove. Edit a profile's mods and order.
+- Import from the clipboard, a file, a Steam collection or a saved world. Export a profile as a &lt;Mods&gt; list, Steam links or a Steam collection.
+- Folders: separate folders for Available and Active mods. The order buttons move folders and mods; OK always saves the real load order.
+- Notes: right-click any mod; the note shows on hover.
+- Check Mods: missing dependencies (add one or all, downloaded first), unavailable or not downloaded mods, and conflicts, grouped by severity. Never blocks a world.
 
-    <Tooltip>Mod profiles, folders, notes and a mod issue check on the Workshop mod screen.</Tooltip>
+Settings: hide the category buttons.
 
-    <Description>Work in progress. Not ready for release.
+Client only, no server install. Changes only the mod screen; press OK there to keep them.
 
-Adds buttons to the Workshop mod screen (New Game, Edit World, scenario customise), styled like Pulsar's own screens.
-
-- Profiles: save the Active mods as a named profile; Load shows its mods, then Add, Replace or Remove.
-- Export a profile as a &lt;Mods&gt; list, Steam links or a Steam collection.
-- Import from the clipboard, a file, a Steam collection or a saved world. Both are in the Profiles window.
-- Separate folders for Available and Active mods; the order buttons move folders and mods. Loading a profile files its mods in a folder named after it.
-- Right-click a mod for notes (shown on hover) and folders.
-- Check Mods: issues grouped and coloured by severity. Add missing dependencies (downloading them if needed), one or all. Never blocks a world.
-- Setting: hide the category buttons.
-
-Changes apply to the mod screen only; press OK there to keep them.
-
-Client only. No server install needed.</Description>
+Docs and bug reports: https://github.com/Po11arr/PolarsModProfiles
+    </Description>
 
     <SourceDirectories>
         <Directory>ClientPlugin</Directory>
     </SourceDirectories>
 
-    <!-- Set to the tested, pushed commit before submitting to PluginHub -->
-    <Commit>TODO Git commit hash</Commit>
+    <Hidden>false</Hidden>
+
+    <!-- Set to the hash of the tested commit before submitting to PluginHub -->
+    <Commit>fa30d380edbaaa559626986d26377869f8ada3fd</Commit>
 
 </PluginData>

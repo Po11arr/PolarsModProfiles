@@ -1,10 +1,20 @@
 ﻿# Polar's Mod Profiles
 
-Client plugin for Space Engineers, loaded by [Pulsar](https://github.com/SpaceGT/Pulsar).
+Mod profiles, folders, notes and a mod issue check for the Space Engineers Workshop mod screen. Client plugin for [Pulsar](https://github.com/SpaceGT/Pulsar).
 
-**Work in progress.** See `HANDOFF.md` for the full spec.
+**Multiplayer:** no server install. It only changes the mod list of the world you are setting up, on your own PC.
 
-## Current state (0.16.0)
+![The mod screen with the plugin's buttons, the Mod Issues window, Profiles and Export Profile](docs/images/00-overview.jpg)
+
+Top row: the Workshop mod screen with the plugin's buttons, and Check Mods. Bottom row: Profiles, and exporting a profile.
+
+![Profiles: save the Active mods as a profile, then add, replace, edit, import or export it](docs/images/feature-profiles.png)
+
+![Check Mods: missing dependencies, unavailable mods and conflicts, grouped by severity](docs/images/feature-check-mods.png)
+
+![Folders and notes: separate folders for Available and Active mods, and a note on any mod](docs/images/feature-folders.png)
+
+## What it does (0.16.0)
 
 - **Profiles**, **Check Mods**, **New Folder** and **Folder View** buttons on the Workshop mod screen, in a column to the right of Active mods, styled like Pulsar's own screen.
   - Available from New Game, Edit World (Load menu) and the scenario customise screen, which all open the same mod screen.

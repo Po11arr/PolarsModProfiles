@@ -369,3 +369,6 @@ MigrationBackup/
 
 # Private notes, not published
 CLAUDE.md
+
+# Promo images (GitHub social preview, Discord), kept out of the repo
+promo/

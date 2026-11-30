@@ -1,0 +1,39 @@
+﻿<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- The ID of your plugin, never change this -->
+    <Id>Po11arr/PolarsModProfiles</Id>
+
+    <!-- GitHub repository ID -->
+    <RepoId>Po11arr/PolarsModProfiles</RepoId>
+
+    <FriendlyName>Polar's Mod Profiles</FriendlyName>
+
+    <Author>Po11arr</Author>
+
+    <Tooltip>Mod profiles, folders, notes and a mod issue check on the Workshop mod screen.</Tooltip>
+
+    <Description>Work in progress. Not ready for release.
+
+Adds buttons to the Workshop mod screen (New Game, Edit World, scenario customise), styled like Pulsar's own screens.
+
+- Profiles: save the Active mods as a named profile; Load shows its mods, then Add, Replace or Remove.
+- Export a profile as a &lt;Mods&gt; list, Steam links or a Steam collection.
+- Import from the clipboard, a file, a Steam collection or a saved world. Both are in the Profiles window.
+- Separate folders for Available and Active mods; the order buttons move folders and mods. Loading a profile files its mods in a folder named after it.
+- Right-click a mod for notes (shown on hover) and folders.
+- Check Mods: issues grouped and coloured by severity. Add missing dependencies (downloading them if needed), one or all. Never blocks a world.
+- Setting: hide the category buttons.
+
+Changes apply to the mod screen only; press OK there to keep them.
+
+Client only. No server install needed.</Description>
+
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+
+    <!-- Set to the tested, pushed commit before submitting to PluginHub -->
+    <Commit>TODO Git commit hash</Commit>
+
+</PluginData>

@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using Sandbox.Engine.Networking;
 using ModItem = VRage.Game.MyObjectBuilder_Checkpoint.ModItem;
 
 namespace PolarsModProfiles.Profiles;
@@ -61,10 +62,28 @@ internal static class ModListOps
         return mod.Name ?? "?";
     }
 
+    // The game's default Workshop service (Steam on Steam), or null if the game has none yet.
+    public static string DefaultServiceName
+    {
+        get
+        {
+            try
+            {
+                return MyGameService.GetDefaultUGC()?.ServiceName;
+            }
+            catch (Exception)
+            {
+                return null; // Workshop services not set up yet; entries keep no service
+            }
+        }
+    }
+
     // Fills in the default Workshop service for entries without one, as vanilla does for
     // the list it edits (MyGuiScreenMods constructor).
     public static void FillMissingServiceNames(List<ModItem> mods, string defaultServiceName)
     {
+        if (string.IsNullOrEmpty(defaultServiceName))
+            return;
         for (var i = 0; i < mods.Count; i++)
         {
             var mod = mods[i];

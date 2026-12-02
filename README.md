@@ -14,7 +14,7 @@ Top row: the Workshop mod screen with the plugin's buttons, and Check Mods. Bott
 
 ![Folders and notes: separate folders for Available and Active mods, and a note on any mod](docs/images/feature-folders.png)
 
-## What it does (0.16.0)
+## What it does (0.16.1)
 
 - **Profiles**, **Check Mods**, **New Folder** and **Folder View** buttons on the Workshop mod screen, in a column to the right of Active mods, styled like Pulsar's own screen.
   - Available from New Game, Edit World (Load menu) and the scenario customise screen, which all open the same mod screen.

@@ -349,8 +349,9 @@ public class ProfileModsDialog : PulsarStyleScreen
             Log.Info($"Profile \"{profileName}\" {action} ({newActiveMods.Count} active mods)");
 
             // Check the new mod list; the issue list opens only if something is found.
+            // Check what the screen now holds (with services filled in), not the list passed in.
             if (action != "removed")
-                IssuesDialog.CheckAfterProfileLoad(modsScreen, newActiveMods);
+                IssuesDialog.CheckAfterProfileLoad(modsScreen, ModScreenAccess.GetActiveMods(modsScreen));
         }
         catch (Exception e)
         {

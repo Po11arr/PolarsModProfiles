@@ -82,11 +82,17 @@ internal static class ModListFormats
             }
 
             var service = ((string)item.Element("PublishedServiceName"))?.Trim();
+            if (string.IsNullOrEmpty(service))
+                service = null; // filled in below
             var friendlyName = (string)item.Attribute("FriendlyName");
 
             mods.Add(new ModItem(modName, id, service, friendlyName));
         }
 
+        // Older Sandbox_config.sbc files and hand-written lists leave out PublishedServiceName.
+        // Vanilla's MyGuiScreenMods fills in the default service for those, so do the same:
+        // otherwise the same mod would have a different key here than in the Active mods.
+        ModListOps.FillMissingServiceNames(mods, ModListOps.DefaultServiceName);
         return mods;
     }
 

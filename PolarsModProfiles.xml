@@ -30,6 +30,6 @@ Docs and bug reports: https://github.com/Po11arr/PolarsModProfiles
     <Hidden>false</Hidden>
 
     <!-- Set to the hash of the tested commit before submitting to PluginHub -->
-    <Commit>8a01613c69e8d8cbe0725c6f940d52c1a21b7383</Commit>
+    <Commit>143417d3337001e9d4e72fcfb73539fc6364944b</Commit>
 
 </PluginData>

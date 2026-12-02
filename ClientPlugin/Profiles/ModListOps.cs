@@ -9,10 +9,25 @@ namespace PolarsModProfiles.Profiles;
 internal static class ModListOps
 {
     // Workshop mods are identified by ID and service, local mods (ID 0) by folder name.
+    // A Workshop mod with no service counts as the default service, as vanilla treats it, so
+    // entries saved without one (old profiles, folders, notes) match the same mod on screen.
     public static string KeyOf(ModItem mod) =>
         mod.PublishedFileId != 0
-            ? mod.PublishedFileId + "@" + (mod.PublishedServiceName ?? "").ToLowerInvariant()
+            ? mod.PublishedFileId + "@" + ServiceKey(mod.PublishedServiceName)
             : "local:" + (mod.Name ?? "").ToLowerInvariant();
+
+    private static string defaultServiceKey;
+
+    private static string ServiceKey(string serviceName)
+    {
+        if (!string.IsNullOrEmpty(serviceName))
+            return serviceName.ToLowerInvariant();
+
+        // Cached once known; the game's default service does not change while it runs.
+        if (defaultServiceKey == null)
+            defaultServiceKey = DefaultServiceName?.ToLowerInvariant();
+        return defaultServiceKey ?? "";
+    }
 
     // Current mods, then the profile's mods that are not already present, in profile order.
     public static List<ModItem> Union(List<ModItem> current, List<ModItem> profile)
